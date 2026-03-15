@@ -1,7 +1,7 @@
 local p = require("mandacaru.palette")
 local config = require("mandacaru.config")
 
-local bg_base = p.highlight_low
+local bg_base = p.surface
 if config.options.styles.transparency then
 	bg_base = "NONE"
 end

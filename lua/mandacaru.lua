@@ -15,7 +15,7 @@ local function set_highlights()
 		fg = fg or groups.border
 		return {
 			fg = fg,
-			bg = (config.options.extend_background_behind_borders and not styles.transparency) and palette.base
+			bg = (config.options.extend_background_behind_borders and not styles.transparency) and palette.surface
 				or "NONE",
 		}
 	end
@@ -78,13 +78,13 @@ local function set_highlights()
 		IndentBlanklineSpaceCharBlankline = { fg = palette.muted, nocombine = true },
 	}
 	local default_highlights = {
-		ColorColumn = { bg = palette.highlight_low },
+		ColorColumn = { bg = palette.overlay },
 		Conceal = { bg = "NONE" },
 		CurSearch = { fg = palette.base, bg = palette.sky },
-		Cursor = { fg = palette.text, bg = palette.highlight_Med },
+		Cursor = { fg = palette.text, bg = palette.highlight_med },
 		CursorColumn = { bg = palette.overlay },
 		-- CursorIM = {},
-		CursorLine = { bg = palette.highlight_low },
+		CursorLine = { bg = palette.overlay },
 		CursorLineNr = { fg = palette.subtle, bold = styles.bold },
 		-- DarkenedPanel = { },
 		-- DarkenedStatusline = {},
@@ -202,9 +202,9 @@ local function set_highlights()
 		LspCodeLens = { fg = palette.subtle },
 		LspCodeLensSeparator = { fg = palette.muted },
 		LspInlayHint = { fg = palette.muted, bg = palette.muted, blend = 10 },
-		LspReferenceRead = { bg = palette.highlight_Med },
-		LspReferencetext = { bg = palette.highlight_Med },
-		LspReferenceWrite = { bg = palette.highlight_Med },
+		LspReferenceRead = { bg = palette.highlight_med },
+		LspReferencetext = { bg = palette.highlight_med },
+		LspReferenceWrite = { bg = palette.highlight_med },
 		Macro = { fg = palette.cactus },
 		Number = { fg = palette.sky },
 		Operator = { fg = palette.subtle },
@@ -493,13 +493,13 @@ local function set_highlights()
 
 		-- nvim-neotest/neotest
 		NeotestAdapterName = { fg = palette.cactus },
-		NeotestBorder = { fg = palette.highlight_Med },
+		NeotestBorder = { fg = palette.highlight_med },
 		NeotestDir = { fg = palette.land },
-		NeotestExpandMarker = { fg = palette.highlight_Med },
+		NeotestExpandMarker = { fg = palette.highlight_med },
 		NeotestFailed = { fg = palette.mandacaru },
 		NeotestFile = { fg = palette.text },
-		NeotestFocused = { fg = palette.sky, bg = palette.highlight_Med },
-		NeotestIndent = { fg = palette.highlight_Med },
+		NeotestFocused = { fg = palette.sky, bg = palette.highlight_med },
+		NeotestIndent = { fg = palette.highlight_med },
 		NeotestMarked = { fg = palette.sand, bold = styles.bold },
 		NeotestNamespace = { fg = palette.sky },
 		NeotestPassed = { fg = palette.flower },
@@ -765,7 +765,7 @@ local function set_highlights()
 		Navictext = { fg = palette.subtle },
 
 		-- folke/noice.nvim
-		NoiceCursor = { fg = palette.highlight_High, bg = palette.text },
+		NoiceCursor = { fg = palette.highlight_high, bg = palette.text },
 
 		-- folke/trouble.nvim
 		Troubletext = { fg = palette.subtle },
@@ -971,11 +971,11 @@ local function set_highlights()
 		GrugFarResultsStats = { fg = palette.cactus },
 
 		-- yetone/avante.nvim
-		AvanteTitle = { fg = palette.highlight_High, bg = palette.sand },
+		AvanteTitle = { fg = palette.highlight_high, bg = palette.sand },
 		AvanteReversedTitle = { fg = palette.sand },
-		AvanteSubtitle = { fg = palette.highlight_Med, bg = palette.land },
+		AvanteSubtitle = { fg = palette.highlight_med, bg = palette.land },
 		AvanteReversedSubtitle = { fg = palette.land },
-		AvanteThirdTitle = { fg = palette.highlight_Med, bg = palette.cactus },
+		AvanteThirdTitle = { fg = palette.highlight_med, bg = palette.cactus },
 		AvanteReversedThirdTitle = { fg = palette.cactus },
 		AvantePromptInput = { fg = palette.text, bg = groups.panel },
 		AvantePromptInputBorder = { fg = groups.border },
@@ -983,14 +983,14 @@ local function set_highlights()
 		-- Saghen/blink.cmp
 		BlinkCmpDoc = { bg = palette.highlight_low },
 		BlinkCmpDocSeparator = { bg = palette.highlight_low },
-		BlinkCmpDocBorder = { fg = palette.highlight_High },
+		BlinkCmpDocBorder = { fg = palette.highlight_high },
 		BlinkCmpGhosttext = { fg = palette.muted },
 
 		BlinkCmpLabel = { fg = palette.muted },
 		BlinkCmpLabelDeprecated = { fg = palette.muted, strikethrough = true },
 		BlinkCmpLabelMatch = { fg = palette.text, bold = styles.bold },
 
-		BlinkCmpDefault = { fg = palette.highlight_Med },
+		BlinkCmpDefault = { fg = palette.highlight_med },
 		BlinkCmpKindtext = { fg = palette.flower },
 		BlinkCmpKindMethod = { fg = palette.land },
 		BlinkCmpKindFunction = { fg = palette.land },

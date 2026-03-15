@@ -16,8 +16,8 @@ local variants = {
 		flower = "#b8d4b4",
 		sunset = "#da8881",
 		highlight_low = "#5d2719",
-		highlight_Med = "#6c473d",
-		highlight_High = "#a25039",
+		highlight_med = "#6c473d",
+		highlight_high = "#a25039",
 		none = "NONE",
 	},
 }

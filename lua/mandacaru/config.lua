@@ -1,6 +1,6 @@
 ---@alias Variant "main" | "darker"
 ---@alias Palette { base: string, surface: string, overlay: string, muted: string, subtle: string, text: string, mandacaru: string, sky: string, sand: string, flower: string, land: string, cactus: string }
----@alias PaletteColor "base" | "surface" | "overlay" | "muted" | "subtle" | "text" | "mandacaru" | "sky" | "sand" | "flower" | "land" | "cactus" | "highlight_low" | "light_deisgn_med" | "highlight_High" | "none"
+---@alias PaletteColor "base" | "surface" | "overlay" | "muted" | "subtle" | "text" | "mandacaru" | "sky" | "sand" | "flower" | "land" | "cactus" | "highlight_low" | "highlight_med" | "highlight_high" | "none"
 ---@alias Highlight { link: string, inherit: boolean } | { fg: string, bg: string, sp: string, bold: boolean, italic: boolean, undercurl: boolean, underline: boolean, underdouble: boolean, underdotted: boolean, underdashed: boolean, strikethrough: boolean, inherit: boolean }
 
 local config = {}
@@ -39,9 +39,9 @@ config.options = {
 
 	---@type table<string, string | PaletteColor>
 	groups = {
-		border = "highlight_Med",
+		border = "highlight_med",
 		link = "cactus",
-		panel = "base",
+		panel = "surface",
 
 		error = "sunset",
 		hint = "sky",
@@ -60,7 +60,7 @@ config.options = {
 		git_rename = "sky",
 		git_stage = "cactus",
 		git_text = "text",
-		git_untracked = "highlight_Hight",
+		git_untracked = "highlight_hight",
 
 		---@type string | PaletteColor
 		h1 = "flower",
