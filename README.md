@@ -1,11 +1,7 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/oxechicao/turnstyle/refs/heads/main/turnstyle.png" width="89" />
-    <h2 align="center">Turnstyle for Neovim</h2>
+    <img src="https://raw.githubusercontent.com/oxechicao/mandacaru-vs/refs/heads/main/mandacaru.png" width="89" />
+    <h2 align="center">Mandacaru theme for Neovim</h2>
 </p>
-
-This project would never exists without rose-pine theme.
-It was started as a fork of [rose-pine/neovim](https://github.com/rose-pine/neovim).
-I customized it based on [Vscode Turnstyle theme](https://github.com/oxechicao/turnstyle) that I created.
 
 ## How to use it
 
@@ -14,12 +10,12 @@ I customized it based on [Vscode Turnstyle theme](https://github.com/oxechicao/t
 **Structured Setup**
 
 ```lua
--- lua/plugins/turnstyle.lua
+-- lua/plugins/mandacaru.lua
 return {
-	"oxechicao/turnstyle-neovim",
-	name = "turnstyle",
+	"oxechicao/mandacaru-nv",
+	name = "mandacaru",
 	config = function()
-		vim.cmd("colorscheme turnstyle")
+		vim.cmd("colorscheme mandacaru")
 	end
 }
 ```
@@ -27,5 +23,5 @@ return {
 **Single file**
 
 ```lua
-{ "oxechicao/turnstyle-neovim", name = "turnstyle" }
+{ "oxechicao/mandacaru-nv", name = "mandacaru" }
 ```
